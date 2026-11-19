@@ -1,45 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-family: 'Arial', sans-serif;
-  font-size: 16px;
-  line-height: 1;
+  font-size: 14px;
+  line-height: 1.4;
   color: #000;
   background-color: #fff;
-  margin: 10;
+  margin: 0;
+  padding: 0;
   overflow: hidden;
 }
 
-p{
-  color:#282828;
-  font-size: 16px;
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
 }
 
-
-h1 {
-  background-color:#006690;
-  color: #fff;
-  font-size: 22px;
-  font-weight: 400;
-  line-height: 1.2;
-  margin: 0 0 10px;
+.filter-container {
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ddd;
 }
 
-.tintedBlackLeft {
-  background-color:#00000033;
-  color: #fff;
-  text-transform: uppercase;
-  font-size: 12px;
-  font-weight: 400;
-  line-height: 1.2;
-  padding:11px 11px 11px 0px;
+.filter-input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.2s;
 }
 
-button {
-  padding: 5px 9px 5px 9px;
-  border-radius: 3px;
-  font-size: 18px;
-  border: 1px solid #0091CE;
-  background-color: #0091CE;
+.filter-input:focus {
+  border-color: #0091CE;
+}
+
+.table-container {
+  flex: 1;
+  overflow-y: auto;
+  position: relative;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+thead {
+  position: sticky;
+  top: 0;
+  background-color: #006690;
+  z-index: 10;
+}
+
+th {
   color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  padding: 12px;
+  border-bottom: 2px solid #004d6d;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+tbody tr:hover {
+  background-color: #f0f8ff;
+}
+
+tbody tr.selected {
+  background-color: #cce7ff;
+}
+
+td {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #282828;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+.no-results {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-style: italic;
 }

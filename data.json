@@ -1,0 +1,1010 @@
+[
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "BRYAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F 2",
+			"__ID" : "13HVXS40PIVV0J34IXRQVKE"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "242"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "DAVEY",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F 3",
+			"__ID" : "13HVXS40PIVV0J35SVL5XE6"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "243"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "MICHAEL",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "F 4",
+			"__ID" : "13HVXS40PIVV0J372TEKZ7Y"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "244"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "DALTON",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F 8",
+			"__ID" : "13HVXS40PIVV0J3AWMUU4PA"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "245"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "JIM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F BOB",
+			"__ID" : "13HVXS40PIVV0J3G0E4IC0E"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "246"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "MICHAEL",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "F BV",
+			"__ID" : "13HVXS40PIVV0J3HABXXDU6"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "247"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "DEAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F DB",
+			"__ID" : "13HVXS40PIVV0J3IK9RCFNY"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "248"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "FAYETTE WASTE            ",
+			"Status" : "Active",
+			"Type" : "Trash\rCommercial",
+			"_RouteNumber" : "F FAY",
+			"__ID" : "15PITHAAQG73WJRDZQ6Z6FS"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "249"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "DEVIN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F GB",
+			"__ID" : "13HVXS40PIVV0J3JU7KRHHQ"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "250"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "THOMAS",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "F MG",
+			"__ID" : "13HVXS40PIVV0J3L45E6JBI"
+		},
+		"modId" : "13",
+		"portalData" : {},
+		"recordId" : "251"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F SB",
+			"__ID" : "13HVXS40PIVV0J3ME37LL5A"
+		},
+		"modId" : "12",
+		"portalData" : {},
+		"recordId" : "252"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "RICK",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "F WM",
+			"__ID" : "13HVXS40PIVV0J3NO110MZ2"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "253"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "BRYAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "H 2",
+			"__ID" : "13HVXS40PIVV0J3RHUH9SGE"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "254"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "DANIEL                  ",
+			"Status" : "Active",
+			"Type" : "Trash\rCommercial\rResidential",
+			"_RouteNumber" : "H 4",
+			"__ID" : "15PITHAAQG73WJRLND3HHEG"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "255"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "JIM\r",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "H BOB",
+			"__ID" : "13HVXS40PIVV0J3WLLQXZRJ"
+		},
+		"modId" : "12",
+		"portalData" : {},
+		"recordId" : "256"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "MICHAEL",
+			"Status" : "Active",
+			"Type" : "Residential\rCommercial",
+			"_RouteNumber" : "H BV",
+			"__ID" : "13HVXS40PIVV0J3XVJKD1LB"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "257"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "DEAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "H DB",
+			"__ID" : "13HVXS40PIVV0J3Z5HDS3F3"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "258"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "DALTON",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "H GB",
+			"__ID" : "13HVXS40PIVV0J40FF7758V"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "259"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "THOMAS",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "H MG",
+			"__ID" : "13HVXS40PIVV0J41PD0M72N"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "260"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "DEVIN                  ",
+			"Status" : "Active",
+			"Type" : "Trash\rResidential\rCommercial",
+			"_RouteNumber" : "H RES",
+			"__ID" : "15PITHAAQG73WJRTAZZZSD4"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "261"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "RICK",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "H WM",
+			"__ID" : "13HVXS40PIVV0J48323PG7J"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "264"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "ADAM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M 2",
+			"__ID" : "13HVXS40PIVV0J4AMXQJJV3"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "265"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "DAVE FLEMING",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M 3",
+			"__ID" : "13HVXS40PIVV0J4BWVJYLOV"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "266"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "BRYAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M 4",
+			"__ID" : "13HVXS40PIVV0J4D6TDDNIN"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "267"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "JIM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M BOB",
+			"__ID" : "13HVXS40PIVV0J4FQP07R67"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "269"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "DEAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M DB",
+			"__ID" : "13HVXS40PIVV0J4H0MTMSZZ"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "271"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "DALTON",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M GB",
+			"__ID" : "13HVXS40PIVV0J4IAKN1UTR"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "272"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "DANIEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M MG",
+			"__ID" : "13HVXS40PIVV0J4JKIGGWNJ"
+		},
+		"modId" : "12",
+		"portalData" : {},
+		"recordId" : "273"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "MICHAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M RES",
+			"__ID" : "13HVXS40PIVV0J4KUG9VYHB"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "274"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M SB",
+			"__ID" : "13HVXS40PIVV0J4M4E3B0B3"
+		},
+		"modId" : "12",
+		"portalData" : {},
+		"recordId" : "275"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "RICK",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "M WM",
+			"__ID" : "13HVXS40PIVV0J4NEBWQ24V"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "276"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "SAT",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "S 2",
+			"__ID" : "13HVXS40PIVV0J4OO9Q53YN"
+		},
+		"modId" : "13",
+		"portalData" : {},
+		"recordId" : "277"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "SAT",
+			"Name" : "LEE",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "S BOB",
+			"__ID" : "13HVXS40PIVV0J4PY7JK5SF"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "278"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "SAT",
+			"Name" : "ADAM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "S DB",
+			"__ID" : "13HVXS40PIVV0J4R85CZ7M7"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "279"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "SAT",
+			"Name" : "THOMAS",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "S MG",
+			"__ID" : "13HVXS40PIVV0J4TS0ZTB9R"
+		},
+		"modId" : "12",
+		"portalData" : {},
+		"recordId" : "281"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "SAT",
+			"Name" : "FLEMING",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "S WM",
+			"__ID" : "13HVXS40PIVV0J4V1YT8D3J"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "282"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T 2",
+			"__ID" : "13HVXS40PIVV0J4XLUG2GR3"
+		},
+		"modId" : "12",
+		"portalData" : {},
+		"recordId" : "283"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "BRYAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T 3",
+			"__ID" : "13HVXS40PIVV0J4YVS9HIKV"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "284"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "DAVEY",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T 4",
+			"__ID" : "13HVXS40PIVV0J505Q2WKEN"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "285"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "DEVIN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T 5",
+			"__ID" : "13HVXS40PIVV0J51FNWBM8F"
+		},
+		"modId" : "12",
+		"portalData" : {},
+		"recordId" : "286"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "JIM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T BOB",
+			"__ID" : "13HVXS40PIVV0J53ZJJ5PVZ"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "288"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "MICHAEL",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "T BV",
+			"__ID" : "13HVXS40PIVV0J559HCKRPR"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "289"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "DEAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T DB",
+			"__ID" : "13HVXS40PIVV0J56JF5ZTJJ"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "290"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "DALTON",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "T GB",
+			"__ID" : "13HVXS40PIVV0J57TCZEVDB"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "291"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "THOMAS",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T MG",
+			"__ID" : "13HVXS40PIVV0J593ASTX73"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "292"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "DEVIN",
+			"Status" : "Active",
+			"Type" : "Commercial\rResidential",
+			"_RouteNumber" : "T RES",
+			"__ID" : "13HVXS40PIVV0J5AD8M8Z0V"
+		},
+		"modId" : "13",
+		"portalData" : {},
+		"recordId" : "293"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "RICK",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T WM",
+			"__ID" : "13HVXS40PIVV0J5CX4932OF"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "294"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "SAT",
+			"Name" : "DANIEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "U BOB",
+			"__ID" : "13HVXS40PIVV0J5E722I4I7"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "295"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "BRYAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W 2",
+			"__ID" : "13HVXS40PIVV0J5GQXPC85R"
+		},
+		"modId" : "8",
+		"portalData" : {},
+		"recordId" : "297"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "FLEMING",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W 3",
+			"__ID" : "13HVXS40PIVV0J5I0VIR9ZJ"
+		},
+		"modId" : "8",
+		"portalData" : {},
+		"recordId" : "298"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "AIKEN GETS WED           ",
+			"Status" : "Active",
+			"Type" : "Trash\rCommercial",
+			"_RouteNumber" : "W AIK",
+			"__ID" : "15PITHAAQG73WJT72MVARMG"
+		},
+		"modId" : "8",
+		"portalData" : {},
+		"recordId" : "300"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "JIM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W BOB",
+			"__ID" : "13HVXS40PIVV0J5N4MSFHAN"
+		},
+		"modId" : "8",
+		"portalData" : {},
+		"recordId" : "301"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "MICHAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W BV",
+			"__ID" : "13HVXS40PIVV0J5OEKLUJ4F"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "302"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "DEAN",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W DB",
+			"__ID" : "13HVXS40PIVV0J5POIF9KY7"
+		},
+		"modId" : "8",
+		"portalData" : {},
+		"recordId" : "303"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "DALTON",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W GB",
+			"__ID" : "13HVXS40PIVV0J5QYG8OMRZ"
+		},
+		"modId" : "8",
+		"portalData" : {},
+		"recordId" : "304"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "THOMAS",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W MG",
+			"__ID" : "13HVXS40PIVV0J5S8E23OLR"
+		},
+		"modId" : "10",
+		"portalData" : {},
+		"recordId" : "305"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "THOMAS                  ",
+			"Status" : "Active",
+			"Type" : "Trash\rResidential\rCommercial",
+			"_RouteNumber" : "W RES",
+			"__ID" : "15PITHAAQG73WJTEQ9RT2L4"
+		},
+		"modId" : "9",
+		"portalData" : {},
+		"recordId" : "306"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W SB",
+			"__ID" : "13HVXS40PIVV0J5TIBVIQFJ"
+		},
+		"modId" : "11",
+		"portalData" : {},
+		"recordId" : "307"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "RICK",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W WM",
+			"__ID" : "13HVXS40PIVV0J5W27ICU33"
+		},
+		"modId" : "8",
+		"portalData" : {},
+		"recordId" : "308"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "DAVE",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "H 3",
+			"__ID" : "13HVXS40PIVV0J3SRSAOUA6"
+		},
+		"modId" : "3",
+		"portalData" : {},
+		"recordId" : "315"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "T SB",
+			"__ID" : "13HVXS40PIVV0J5BN6FO0UN"
+		},
+		"modId" : "5",
+		"portalData" : {},
+		"recordId" : "318"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "RS WED",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W 5",
+			"__ID" : "13HVXS40PIVV0J5KKR5LDN3"
+		},
+		"modId" : "1",
+		"portalData" : {},
+		"recordId" : "340"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "FRI",
+			"Name" : "ADAM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "R-F 6",
+			"__ID" : "13HVXS40PIVV0J669Q1P8PB"
+		},
+		"modId" : "3",
+		"portalData" : {},
+		"recordId" : "342"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "MON",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "R-M 2",
+			"__ID" : "13HVXS40PIVV0J68TLOJCCV"
+		},
+		"modId" : "4",
+		"portalData" : {},
+		"recordId" : "343"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "SAT",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "R-S1",
+			"__ID" : "13HVXS40PIVV0J6A3JHYE6N"
+		},
+		"modId" : "5",
+		"portalData" : {},
+		"recordId" : "344"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "DAVE",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "R-T1",
+			"__ID" : "13HVXS40PIVV0J6BDHBDG0F"
+		},
+		"modId" : "2",
+		"portalData" : {},
+		"recordId" : "345"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "TUE",
+			"Name" : "ADAM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "R-T3",
+			"__ID" : "13HVXS40PIVV0J6CNF4SHU7"
+		},
+		"modId" : "3",
+		"portalData" : {},
+		"recordId" : "346"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "RAFAEL",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "R-TH 1",
+			"__ID" : "13HVXS40PIVV0J6DXCY7JNZ"
+		},
+		"modId" : "4",
+		"portalData" : {},
+		"recordId" : "347"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "ADAM",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "R-W2",
+			"__ID" : "13HVXS40PIVV0J6J147VQZ3"
+		},
+		"modId" : "3",
+		"portalData" : {},
+		"recordId" : "348"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "HB",
+			"Status" : "Active",
+			"Type" : "Residential\rCommercial",
+			"_RouteNumber" : "R0061",
+			"__ID" : "IEZ8D7RI0LJ6NTCOY9UVZW"
+		},
+		"modId" : "3",
+		"portalData" : {},
+		"recordId" : "349"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "THU",
+			"Name" : "AIKEN THURS",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "H AIKEN",
+			"__ID" : "5WOSHQ1OY6F3F754VUJK"
+		},
+		"modId" : "4",
+		"portalData" : {},
+		"recordId" : "421"
+	},
+	{
+		"fieldData" : 
+		{
+			"Day" : "WED",
+			"Name" : "FAYETTE",
+			"Status" : "Active",
+			"Type" : "Commercial",
+			"_RouteNumber" : "W FAY",
+			"__ID" : "5WOSHQ1OY6F3GH305JBG"
+		},
+		"modId" : "2",
+		"portalData" : {},
+		"recordId" : "422"
+	}
+]

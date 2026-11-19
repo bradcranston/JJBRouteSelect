@@ -5,13 +5,33 @@
     <style>
       @import "./src/style.css";
     </style>
-    <title>JSDev</title>
+    <title>Route Selector</title>
   </head>
   <body>
-    <h1>Alright. You're set.</h1>
-      <h2 class="tintedBlackLeft">Now build something amazing!</h2>
-      <p>JS in FM is amazing</p>
-    <button type="button">Click Me!</button>
+    <div id="app">
+      <div class="filter-container">
+        <input 
+          type="text" 
+          id="filterInput" 
+          placeholder="Filter routes by day, name, or route number..."
+          class="filter-input"
+        />
+      </div>
+      <div class="table-container">
+        <table id="routeTable">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Name</th>
+              <th>Route</th>
+            </tr>
+          </thead>
+          <tbody id="routeTableBody">
+            <!-- Routes will be rendered here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
 
     <script type="module">
       import "./src/index.js";
